@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caffe Hulkam - Beranda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-amber-50 text-stone-800" data-page="beranda">
+
+  <!-- Header: Logo, Nama Sistem, Navigasi -->
+  <header class="sticky top-0 z-20 bg-stone-900 text-amber-50 shadow">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#beranda" class="flex items-center gap-2 font-bold text-lg">
+        <span class="grid place-items-center w-9 h-9 rounded-full bg-amber-500 text-stone-900">CH</span>
+        Caffe Hulkam
+      </a>
+      <div class="flex gap-5 text-sm">
+        <a href="#beranda" class="hover:text-amber-400">Beranda</a>
+        <a href="#data" class="hover:text-amber-400">Data</a>
+        <a href="#form" class="hover:text-amber-400">Form</a>
+        <a href="#kontak" class="hover:text-amber-400">Kontak</a>
+        <a href="admin.html" class="text-amber-400 font-semibold">Admin</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 space-y-10">
+    <!-- Banner -->
+    <section id="beranda" class="banner rounded-2xl text-amber-50 text-center px-6 py-16">
+      <h1 class="text-3xl md:text-5xl font-extrabold">Selamat Datang di Caffe Hulkam</h1>
+      <p class="mt-3 max-w-xl mx-auto text-amber-100">Kopi pilihan, camilan hangat, dan tempat nyaman untuk bekerja atau berkumpul.</p>
+      <a href="#form" class="inline-block mt-6 rounded-lg bg-amber-500 px-6 py-3 font-semibold text-stone-900 hover:bg-amber-400">Pesan Sekarang</a>
+    </section>
+
+    <!-- Tiga Kartu -->
+    <section class="grid gap-4 md:grid-cols-3">
+      <article class="card">
+        <div class="text-4xl">☕</div>
+        <h2 class="mt-2 font-bold text-lg">Kopi Pilihan</h2>
+        <p class="text-sm text-stone-600">Biji kopi nusantara yang diseduh segar setiap hari.</p>
+      </article>
+      <article class="card">
+        <div class="text-4xl">🥐</div>
+        <h2 class="mt-2 font-bold text-lg">Makanan &amp; Camilan</h2>
+        <p class="text-sm text-stone-600">Teman ngopi mulai dari roti bakar sampai nasi goreng.</p>
+      </article>
+      <article class="card">
+        <div class="text-4xl">📶</div>
+        <h2 class="mt-2 font-bold text-lg">Tempat Nyaman</h2>
+        <p class="text-sm text-stone-600">Wi-Fi, colokan listrik, dan suasana yang tenang.</p>
+      </article>
+    </section>
+
+    <!-- Data Menu -->
+    <section id="data" class="card">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="text-xl font-bold">Daftar Menu</h2>
+        <input id="cariMenu" type="search" placeholder="Cari menu..." class="input sm:w-64">
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-stone-100">
+            <tr><th class="th">Nama</th><th class="th">Kategori</th><th class="th">Harga</th><th class="th">Status</th></tr>
+          </thead>
+          <tbody id="tabelPublik"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Form Pemesanan -->
+    <section id="form" class="card">
+      <h2 class="text-xl font-bold mb-4">Form Pemesanan</h2>
+      <form id="formPesan" class="grid gap-4 md:grid-cols-2">
+        <label class="label">Nama Pemesan
+          <input name="nama" required maxlength="50" class="input">
+        </label>
+        <label class="label">Nomor Meja
+          <input name="meja" type="number" min="1" max="50" required class="input">
+        </label>
+        <label class="label">Menu
+          <select name="menuId" id="pilihMenu" required class="input"></select>
+        </label>
+        <label class="label">Jumlah
+          <input name="jumlah" type="number" min="1" value="1" required class="input">
+        </label>
+        <button class="btn md:col-span-2">Kirim Pesanan</button>
+      </form>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="card">
+      <h2 class="text-xl font-bold mb-2">Kontak</h2>
+      <p>Alamat: Jl. Jalan Sinakma</p>
+      <p>Telepon: 085254221251</p>
+      <p>Jam buka: 08.00 - 22.00</p>
+    </section>
+  </main>
+
+  <footer class="bg-stone-900 text-amber-100 text-center text-sm py-4">&copy; By Saulus Bayage - 2026 Caffe Hulkam</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

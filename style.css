@@ -1,0 +1,18 @@
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
+
+.banner { background: linear-gradient(135deg, #1c1917, #78350f); }
+.card { background: #fff; border-radius: 0.75rem; padding: 1.25rem; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.label { display: block; font-size: .875rem; font-weight: 600; }
+.input { display: block; width: 100%; margin-top: .25rem; padding: .5rem .75rem; border: 1px solid #d6d3d1; border-radius: .5rem; background: #fff; font-weight: 400; }
+.input:focus { outline: 2px solid #f59e0b; }
+.btn { background: #92400e; color: #fff; border-radius: .5rem; padding: .5rem 1.25rem; font-weight: 600; }
+.btn:hover { background: #78350f; }
+.th, .td { padding: .6rem .75rem; }
+.td { border-bottom: 1px solid #e7e5e4; }
+.menu-btn { text-align: left; padding: .5rem .75rem; border-radius: .5rem; }
+.menu-btn:hover { background: #57534e; }
+.menu-btn.aktif { background: #f59e0b; color: #1c1917; font-weight: 700; }
+
+.toast { position: fixed; right: 1rem; bottom: 1rem; background: #166534; color: #fff; padding: .75rem 1rem; border-radius: .5rem; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.toast.tampil { opacity: 1; }
